@@ -1,0 +1,13 @@
+{
+  "name": "pocketfolio-review-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pocketfolio Academy AI production review system (local MVP): scripts, storyboards and video cuts with timed, versioned feedback.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test test/*.test.js"
+  }
+}
